@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>
+        {% block title %}
+        My Website
+        {% endblock %}
+    </title>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>My Django Website</h1>
+
+        <nav>
+            <a href="/">Home</a>
+
+            <a href="/about/">About</a>
+
+            <!-- <a href="/contact/">Contact</a> -->
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <main>
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+    <hr>
+
+    <footer>
+
+        <p>Copyright 2026</p>
+
+    </footer>
+
+</body>
+</html>
